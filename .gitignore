@@ -1,0 +1,4 @@
+# Ignore node module since it will be recreated
+# when when you write  npm install
+note_modules
+
