@@ -1,1 +1,1 @@
-this is a project where we will create small programs
+this is a project where we will create small programs where we list pets and their owners.
